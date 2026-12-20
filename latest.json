@@ -1,6 +1,6 @@
 {
   "schemaVersion": "hko-warning-truth/v1",
-  "retrievedAt": "2026-12-20T08:01:40.475Z",
+  "retrievedAt": "2026-12-20T14:09:51.763Z",
   "sourceCommit": "eebfca488c6fde27c5db54797e5cbc11e88d3354",
   "authority": "Hong Kong Observatory Open Data API",
   "truth": {
@@ -19,51 +19,54 @@
     "pre8": [],
     "specialWeatherTips": [
       {
-        "desc": "受強烈冬季季候風影響，本港風勢頗大。今晚及明早天氣寒冷，市區最低氣溫在9度左右，新界部分地區嚴寒，高地氣溫更會接近冰點，市民請注意保暖，並關顧長者及慢性病患者。由於高地及空曠地方風寒效應明顯，市民特別是進行戶外活動的人士請留意天氣變化，注意安全及天文台發出的天氣警告及提示信息。",
-        "updateTime": "2026-12-20T11:45:00+08:00"
-      },
-      {
-        "desc": "預料本港吹偏北強風。市民應提防海面大浪可能帶來的危險。",
-        "updateTime": "2026-12-20T13:45:00+08:00"
+        "desc": "受強烈冬季季候風影響，今晚及明早（12月21日）天氣寒冷，市區最低氣溫在8度左右，新界嚴寒，而高地氣溫顯著較低，並可能結冰。由於天朗氣清，晚間輻射冷卻頗為顯著，新界內陸地區有機會出現結霜現象。市民請注意保暖，並多關顧長者及慢性病患者，而進行戶外活動的人士亦請留意空曠地方初時風寒效應較大。",
+        "updateTime": "2026-12-20T20:20:00+08:00"
       }
     ]
   },
   "sourceHashes": {
-    "warnsum": "d42f02d587ad6bdc7ca550b0778813182f17fe82db39e8823ca27eaec83c4a63",
-    "warningInfo": "9d23046bfd683d4ab911a558b3ea33b9aaeee79172895d45ff1fa17fd9d2218f",
-    "swt": "505c5e2393d9800a5582c25651e0b22bac3b253bead814ede7911b4a3bf26541"
+    "warnsum": "7066c9866ce3b3690624806ef7b960b4bed2113ef5b45e608d1583611ab26c2c",
+    "warningInfo": "67d1a13fdb249cc9c22aedd2babcef74afa8234ccd38236d1226c169301bd1bd",
+    "swt": "55170146346ec6200f33885818aa42fdb780d9d2b44fc2b1af955ed9737ec946"
   },
   "truthFingerprint": "57af32e9873d906f8393fb9079b067fd1f6ec1c34625e376100e9fb0a5c1723c",
-  "contextFingerprint": "113b56c2263208ea2c6808ef3f5ad2281149d9cbe3060202cd202abdde58ab9a",
-  "captureFingerprint": "eb616e450382567ebe235e61105374ad2e7000833480fa2be2bb00a09d95e144",
+  "contextFingerprint": "b519ea404b98d259306c4dac5d28cd72aa9a87d244519670c9ae07adb6f1eace",
+  "captureFingerprint": "86649f701e6ab3f4551c7047ed58b3c125702ccc044f18f1b40269c87f8604b8",
   "sources": [
     {
       "name": "warnsum",
       "url": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=warnsum&lang=tc",
-      "sha256": "d42f02d587ad6bdc7ca550b0778813182f17fe82db39e8823ca27eaec83c4a63",
-      "bytes": 490
+      "sha256": "7066c9866ce3b3690624806ef7b960b4bed2113ef5b45e608d1583611ab26c2c",
+      "bytes": 641
     },
     {
       "name": "warningInfo",
       "url": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=warningInfo&lang=tc",
-      "sha256": "9d23046bfd683d4ab911a558b3ea33b9aaeee79172895d45ff1fa17fd9d2218f",
-      "bytes": 1910
+      "sha256": "67d1a13fdb249cc9c22aedd2babcef74afa8234ccd38236d1226c169301bd1bd",
+      "bytes": 1868
     },
     {
       "name": "swt",
       "url": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=swt&lang=tc",
-      "sha256": "505c5e2393d9800a5582c25651e0b22bac3b253bead814ede7911b4a3bf26541",
-      "bytes": 611
+      "sha256": "55170146346ec6200f33885818aa42fdb780d9d2b44fc2b1af955ed9737ec946",
+      "bytes": 484
     }
   ],
   "sourcePayloads": {
     "warnsum": {
+      "WFROST": {
+        "name": "霜凍警告",
+        "code": "WFROST",
+        "actionCode": "ISSUE",
+        "issueTime": "2026-12-20T16:30:00+08:00",
+        "updateTime": "2026-12-20T16:30:00+08:00"
+      },
       "WCOLD": {
         "name": "寒冷天氣警告",
         "code": "WCOLD",
         "actionCode": "REISSUE",
         "issueTime": "2026-12-19T11:45:00+08:00",
-        "updateTime": "2026-12-20T06:00:00+08:00"
+        "updateTime": "2026-12-20T16:20:00+08:00"
       },
       "WMSGNL": {
         "name": "強烈季候風信號",
@@ -87,26 +90,32 @@
           "contents": [
             "強烈季候風信號現正生效。預料本港吹偏北強風，平均風速每小時超過四十公里。陣風間中達烈風程度。",
             "1. 如果你身在當風地方，會受到偏北風的正面吹襲，請採取預防措施，以防強勁陣風帶來損害。花盆及可能被風吹倒的物件應搬入室內。",
-            "2. 小艇艇戶應採取預防措施，確保小艇安全。檢查甲板上的物件是否綁緊。",
-            "3. 因為海面可能會有大浪，市民應該遠離岸邊及停止所有水上活動。在離岸海域，風浪尤其大。"
+            "2. 打算參加水上運動或進行海上工作人士請特別小心，以防大風大浪帶來的危險。在離岸海域，風浪尤其大。"
           ],
           "warningStatementCode": "WMSGNL",
-          "updateTime": "2026-12-20T13:45:00+08:00"
+          "updateTime": "2026-12-20T20:45:00+08:00"
         },
         {
           "contents": [
             "寒冷天氣警告現正生效。",
-            "本港今日及未來一兩日將會受到強烈冬季季候風影響。",
-            "今明兩日早晚寒冷，市區最低氣溫在10度左右，新界部分地區嚴寒，高地氣溫更有機會接近冰點。",
+            "天文台預測本港今晚及明早天氣寒冷。",
             "市民應注意保暖，多穿禦寒衣物，並應保持室內空氣流通。",
-            "由於高地及空曠地方風勢頗大，風寒效應明顯，身體感覺的溫度比實際氣溫要低，長時間在寒風中有機會導致體溫過低。",
+            "由於高地風勢頗大，風寒效應明顯，身體感覺的溫度比實際氣溫要低，長時間在寒風中有機會導致體溫過低。",
             "如你認識獨居的長者或慢性病患者，請間中致電或探訪他們，看看是否需要提供幫助。",
             "市民使用暖爐或暖風機時，請注意消防安全，遠離易燃物件，及避免電力負荷過重，並切勿於室內生火取暖。",
             "當使用舊式氣體燃料熱水爐時，需確保室內有大量清新空氣。",
             "如僱主及僱員涉及在天氣寒冷下工作，請參照勞工處的《在天氣寒冷期間工作的健康指南》，採取所需的預防措施。"
           ],
           "warningStatementCode": "WCOLD",
-          "updateTime": "2026-12-20T06:00:00+08:00"
+          "updateTime": "2026-12-20T16:20:00+08:00"
+        },
+        {
+          "contents": [
+            "Frost Warning",
+            "天文台提醒農友及有關人士，今晚及明早在新界內陸或高地可能出現地面霜。"
+          ],
+          "warningStatementCode": "WFROST",
+          "updateTime": "2026-12-20T16:30:00+08:00"
         },
         {
           "contents": [
@@ -121,12 +130,8 @@
     "swt": {
       "swt": [
         {
-          "desc": "受強烈冬季季候風影響，本港風勢頗大。今晚及明早天氣寒冷，市區最低氣溫在9度左右，新界部分地區嚴寒，高地氣溫更會接近冰點，市民請注意保暖，並關顧長者及慢性病患者。由於高地及空曠地方風寒效應明顯，市民特別是進行戶外活動的人士請留意天氣變化，注意安全及天文台發出的天氣警告及提示信息。",
-          "updateTime": "2026-12-20T11:45:00+08:00"
-        },
-        {
-          "desc": "預料本港吹偏北強風。市民應提防海面大浪可能帶來的危險。",
-          "updateTime": "2026-12-20T13:45:00+08:00"
+          "desc": "受強烈冬季季候風影響，今晚及明早（12月21日）天氣寒冷，市區最低氣溫在8度左右，新界嚴寒，而高地氣溫顯著較低，並可能結冰。由於天朗氣清，晚間輻射冷卻頗為顯著，新界內陸地區有機會出現結霜現象。市民請注意保暖，並多關顧長者及慢性病患者，而進行戶外活動的人士亦請留意空曠地方初時風寒效應較大。",
+          "updateTime": "2026-12-20T20:20:00+08:00"
         }
       ]
     }
